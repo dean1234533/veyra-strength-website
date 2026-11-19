@@ -2336,3 +2336,6 @@ html {
 .site-footer .footer-cta .footer-cta-eyebrow{color:#d1525c;font:700 12px Manrope,sans-serif;letter-spacing:.28em;margin:0 0 10px}
 .site-footer .footer-cta .footer-cta-title{color:#fff;font:700 clamp(30px,4.2vw,46px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:.01em;margin:0;text-transform:uppercase}
 .site-footer .foot-brand,.site-footer .foot-brand .brand-name{color:#fff;opacity:1}
+
+/* Header: slight red bottom border */
+.site-header{border-bottom:2px solid #a8323b}
