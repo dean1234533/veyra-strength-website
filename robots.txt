@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://dean1234533.github.io/Growwithjay/sitemap.xml
+Sitemap: https://dean1234533.github.io/veyra-strength-website/sitemap.xml

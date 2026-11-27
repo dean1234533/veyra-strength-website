@@ -23,4 +23,4 @@ The reserved .example email address is illustrative. Enquiry, social and WhatsAp
 
 ## Preview and publication
 
-Run `python3 -m http.server 8765 --bind 127.0.0.1` here. mobile-preview.html is an interactive phone-size preview. GitHub Pages publishes main at https://dean1234533.github.io/Growwithjay/ .
+Run `python3 -m http.server 8765 --bind 127.0.0.1` here. mobile-preview.html is an interactive phone-size preview. GitHub Pages publishes main at https://dean1234533.github.io/veyra-strength-website/ .
