@@ -1823,7 +1823,7 @@ html {
   }
   .hero-media::after {
     inset: 0;
-    background: linear-gradient(90deg, #000d 0%, #000a 55%, #0005 100%);
+    background: linear-gradient(90deg, #0008 0%, #0005 55%, #0001 100%);
   }
   .hero-text {
     position: relative;
@@ -1873,7 +1873,7 @@ html {
     line-height: 1.85;
   }
   .hero-media::after {
-    background: linear-gradient(180deg, #0009 0%, #000b 55%, #000d 100%);
+    background: linear-gradient(180deg, #0003 0%, #0006 55%, #0008 100%);
   }
 }
 
@@ -2650,9 +2650,9 @@ html {
     inset: 0;
     background: linear-gradient(
       90deg,
-      rgba(0, 0, 0, 0.82) 0%,
-      rgba(0, 0, 0, 0.6) 45%,
-      rgba(0, 0, 0, 0.15) 100%
+      rgba(0, 0, 0, 0.6) 0%,
+      rgba(0, 0, 0, 0.28) 45%,
+      rgba(0, 0, 0, 0.03) 100%
     );
   }
   .hero-text {
@@ -2795,4 +2795,12 @@ html {
   .foot-brand .brand-name small {
     font-size: 7px;
   }
+}
+
+/* Keep copy defined while allowing the workout footage to stay visible. */
+.hero-text h1,
+.hero-text .eyebrow,
+.hero-text .lead,
+.hero-proof {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
 }
