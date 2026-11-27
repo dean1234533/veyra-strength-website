@@ -120,10 +120,22 @@
   const film = document.getElementById("hero-film");
   if (!film) return;
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
+  const wideFilm = matchMedia("(min-width: 1024px)");
+  const setPoster = () => {
+    film.poster = wideFilm.matches
+      ? "assets/veyra/film-poster-desktop.jpg"
+      : "assets/veyra/film-poster.jpg";
+  };
   const syncPlayback = () => {
     if (motion.matches || document.hidden) film.pause();
     else film.play().catch(() => {});
   };
+  wideFilm.addEventListener("change", () => {
+    setPoster();
+    film.load();
+    syncPlayback();
+  });
+  setPoster();
   motion.addEventListener("change", syncPlayback);
   document.addEventListener("visibilitychange", syncPlayback);
   syncPlayback();

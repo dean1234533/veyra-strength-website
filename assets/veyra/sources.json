@@ -44,5 +44,13 @@
     "file": "training-film.mp4",
     "source": "https://mixkit.co/free-stock-video/a-young-muscular-man-training-at-the-gym-with-the-52079/",
     "license": "https://mixkit.co/license/#videoFree"
+  },
+  {
+    "file": "training-film-desktop.mp4",
+    "derivedPoster": "film-poster-desktop.jpg",
+    "source": "https://mixkit.co/free-stock-video/muscular-man-exercising-with-weights-in-a-gym-44411/",
+    "download": "https://assets.mixkit.co/videos/44411/44411-720.mp4",
+    "license": "https://mixkit.co/license/#videoFree",
+    "edits": "14-second silent web-optimised landscape excerpt"
   }
 ]
