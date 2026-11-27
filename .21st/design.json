@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": {
-    "name": "Growwithjay",
+    "name": "Veyra Strength",
     "productType": null,
     "stack": []
   },
@@ -36,11 +36,11 @@
     "avoid": []
   },
   "decisions": [
-    "Preserve homepage section order and five-page structure.",
-    "User rejected forest, gold, serif and empty illustrated placeholders. Replace with black/white performance direction, condensed bold headlines and orange accents.",
-    "Buttons use stronger solid fills, raised edges, hover lift and a single light sweep. Keep clear press/focus states and respect reduced motion.",
-    "Use original Jay Marson logo, Courage To Grow identity, burgundy #a8323b and media downloaded from growwithjay.co.uk. Preserve enhanced button effects and omit DBS and client count claims.",
-    "Use a single-row mobile/tablet header with a vertical, scrollable navigation panel, large tap targets, outside/Escape closing and breakpoint reset. Verify all five pages at phone, tablet, landscape and desktop widths."
+    "Preserve current layout, responsive hero and navigation, footer, burgundy palette and 3D logo/button effects.",
+    "Use a new geometric V identity and complete SEO-focused service copy for a fictional brand.",
+    "Use locally stored free stock images and footage; never imply model endorsement or client results.",
+    "Replace all original business links with local navigation or clearly labelled demo contact dialogs.",
+    "Use individual SEO metadata, canonical URLs, sitemap and truthful structured data without invented ratings, people, credentials or addresses."
   ],
   "evidence": [],
   "generatedAt": "2026-11-19T11:31:30.067Z"

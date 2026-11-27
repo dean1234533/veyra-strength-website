@@ -1,16 +1,12 @@
-# Business media sources
+# Veyra Strength media
 
-The active site uses media downloaded from https://www.growwithjay.co.uk/ and its public service/coaching pages. Original files are stored under `assets/growwithjay/`; `manifest.json` records each source URL and file size.
+All current site media is local under `assets/veyra/`. `assets/veyra/sources.json` records original downloads, source pages and licenses.
 
-Integrated media:
-- Original Jay Marson logo (header and footer)
-- Original homepage training film and its poster
-- Jay's original portrait
-- Four original progress photos
-- Original personal training, sports massage and online coaching photos
+- Six Pexels photos: coaching, personal training, resistance-band exercise, strength exercise, home training and online coaching.
+- One Unsplash massage photograph.
+- One Mixkit fitness film under the Mixkit Stock Video Free License, plus a locally extracted poster frame.
+- A new geometric V logo authored as SVG for this fictional brand. It is not derived from a stock image or the original trainer's logo.
 
-Brand: Courage To Grow™, Jay Marson. Accent: #a8323b from the live site.
+No stock model is described as an employee, customer or endorser. No before/after claims or testimonial ratings are attached to the photos. License source pages were checked on 27 November 2026: https://www.pexels.com/license/ , https://unsplash.com/license , https://mixkit.co/license/#videoFree .
 
-Business contact details, social and policy destinations were read from the live site. Client outcomes are summaries from the public client success stories page, not invented testimonial quotes.
-
-Previous stock media and the earlier illustration are retained as unused files; the HTML and CSS no longer reference them.
+Earlier stock assets not used by the current site may remain in local development storage. Original trainer files have been removed from the published source tree.

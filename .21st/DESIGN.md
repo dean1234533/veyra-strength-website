@@ -1,11 +1,9 @@
-# Courage To Grow™ — Jay Marson
+# Veyra Strength
 
-Keep only the coaching homepage and dedicated Sports Massage page. About is consolidated into the coach section, pricing goes to live business packages, and contact is on the homepage with direct email/phone/booking actions. Use original logo, portrait, progress composites, service photography and training film from growwithjay.co.uk. Files and source URLs are recorded in assets/growwithjay/manifest.json.
+Fictional personal training, online fitness coaching and sports massage brand. Preserve the present five-page service layout, full-bleed hero, burgundy/black/white palette, condensed headings, geometric raised logo treatment, button effects and responsive navigation. Add a compact site-information page for concept disclosures.
 
-Use black/white surfaces and original burgundy #a8323b accents, Barlow Condensed headings and Manrope text. Preserve raised button edges, hover lift, light sweep, press state and reduced-motion support.
+All trainer-specific identity, copy, testimonials, qualifications, local claims, contact destinations and photos are replaced. Use only local free-to-use illustrative assets in assets/veyra. No stock people may be portrayed as actual clients or team members. The old review carousel is now a training FAQ carousel with no ratings.
 
-Do not reinstate DBS or 100+ clients coached. Show actual public client outcomes rather than fictional reviews. Maintain complete before/after image composites without cropping. There is no demo form or placeholder pricing page; booking links use the live service page.
+SEO uses distinct page titles/descriptions/H1s, clear service keywords, relevant alt text, canonical URLs, social metadata, sitemap and truthful Organization/WebPage schema without fake reviews or addresses.
 
-Navigation uses a single-row header and a scrollable vertical dropdown below 1201px. Keep 50px link targets, outside-tap/Escape closing, keyboard focus restoration, scroll locking and clean breakpoint resets. All five pages were checked at 320, 375, 390, 430, 768, 1024, 1200, 1280 and 1440 CSS pixels, plus 844×390 landscape.
-
-Phones and iPads use hero text over the original full-bleed training film, with a dark contrast overlay. Keep the desktop split hero.
+Enquiry and social controls open a demo dialog. No original business website, booking, social, telephone or WhatsApp link may remain. Keep the reserved .example email as visible concept content only.

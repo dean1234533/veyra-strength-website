@@ -96,7 +96,7 @@
     slides.forEach((_, n) => {
       const b = document.createElement("button");
       b.type = "button";
-      b.setAttribute("aria-label", "Show review " + (n + 1));
+      b.setAttribute("aria-label", "Show answer " + (n + 1));
       b.addEventListener("click", () => go(n));
       dots.appendChild(b);
     });
@@ -127,4 +127,35 @@
   motion.addEventListener("change", syncPlayback);
   document.addEventListener("visibilitychange", syncPlayback);
   syncPlayback();
+})();
+
+// Concept actions never contact a real business or open an unrelated booking page.
+(() => {
+  const dialog = document.getElementById("concept-dialog");
+  if (!dialog) return;
+  const title = document.getElementById("concept-title");
+  let opener;
+  document.querySelectorAll("[data-demo-contact]").forEach((control) => {
+    control.addEventListener("click", (event) => {
+      event.preventDefault();
+      opener = control;
+      title.textContent = control.dataset.demoContact || "Enquiry preview";
+      dialog.showModal();
+    });
+  });
+  const close = () => dialog.close();
+  dialog.querySelector(".dialog-close").addEventListener("click", close);
+  dialog.querySelector("[data-close-dialog]").addEventListener("click", close);
+  dialog.addEventListener("click", (event) => {
+    const r = dialog.getBoundingClientRect();
+    if (
+      event.target === dialog &&
+      (event.clientX < r.left ||
+        event.clientX > r.right ||
+        event.clientY < r.top ||
+        event.clientY > r.bottom)
+    )
+      close();
+  });
+  dialog.addEventListener("close", () => opener?.focus());
 })();
